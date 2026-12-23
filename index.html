@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Pamasko 🎄</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="snow-container" id="snowContainer"></div>
+
+    <audio id="christmasMusic" loop>
+        <source src="christmas.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- WELCOME SCREEN -->
+    <section id="welcomeScreen" class="screen">
+        <div class="welcome-card">
+            <div class="gift">🎁</div>
+            <h1>Merry Christmas, Fam! 🎄</h1>
+            <p>I have a little surprise for everyone...</p>
+            <button id="openGiftBtn" class="main-btn">
+                Open your gift 💗
+            </button>
+        </div>
+    </section>
+
+    <!-- LETTER SCREEN -->
+    <section id="letterScreen" class="screen hidden">
+        <div class="letter-card">
+
+            <div class="decoration">🎄 ✨ 🎀</div>
+
+            <h1>Dear Fam,</h1>
+
+            <p>
+                Merry Christmas to everyone! ❤️
+            </p>
+
+            <p>
+                Thank you for all the memories, laughter,
+                and moments we've shared this year.
+                I hope everyone is happy, healthy,
+                and enjoying this wonderful season.
+            </p>
+
+            <p>
+                I also have one little question...
+                and I hope you answer honestly. HAHAHAHA 😭
+            </p>
+
+            <h2>So, Fam...</h2>
+
+            <h2 class="question">
+                May pamasko ba ako? 👀💸
+            </h2>
+
+            <p class="small-text">
+                Choose wisely. HAHAHAHA
+            </p>
+
+            <div class="button-area">
+                <button id="yesBtn" class="yes-btn">
+                    YES! 💗
+                </button>
+
+                <button id="noBtn" class="no-btn">
+                    NO 😭
+                </button>
+            </div>
+
+            <p id="noMessage"></p>
+
+            <div class="decoration">💗 🎁 💗</div>
+
+        </div>
+    </section>
+
+    <!-- YES SCREEN -->
+    <section id="yesScreen" class="screen hidden">
+        <div class="result-card">
+            <div class="big-emoji">🥳🎉</div>
+
+            <h1>YEHEYYYY!</h1>
+
+            <h2>THANK YOU, FAM! 💗</h2>
+
+            <p>
+                I knew I could count on you!
+                HAHAHAHAHA 😭
+            </p>
+
+            <p>
+                May your Christmas be filled with
+                happiness, blessings, and lots of love!
+            </p>
+
+            <h2 class="thank-you">
+                MERRY CHRISTMAS! 🎄
+            </h2>
+
+            <p>And don't forget my pamasko. CHAR! 😂</p>
+
+            <button id="homeBtn" class="main-btn">
+                Back to beginning 🎀
+            </button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

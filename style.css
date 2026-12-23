@@ -1,0 +1,231 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Trebuchet MS', sans-serif;
+    background: linear-gradient(135deg, #ffe1ef, #ffd0e5, #fff0f7);
+    overflow-x: hidden;
+    color: #a83e70;
+}
+
+.screen {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    position: relative;
+    z-index: 1;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.welcome-card,
+.letter-card,
+.result-card {
+    background: rgba(255, 255, 255, 0.9);
+    width: 100%;
+    max-width: 500px;
+    padding: 40px 30px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(190, 80, 130, 0.18);
+    border: 2px solid white;
+    animation: appear 0.7s ease;
+}
+
+.gift {
+    font-size: 90px;
+    margin-bottom: 15px;
+    animation: bounce 2s infinite;
+}
+
+h1 {
+    color: #d94f91;
+    margin-bottom: 18px;
+}
+
+h2 {
+    color: #c54c83;
+    margin: 18px 0;
+}
+
+p {
+    color: #86536b;
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+.question {
+    font-size: 27px;
+    color: #e64f9b;
+}
+
+.small-text {
+    font-size: 13px;
+    font-style: italic;
+}
+
+.decoration {
+    font-size: 25px;
+    margin: 20px 0;
+}
+
+.main-btn,
+.yes-btn,
+.no-btn {
+    border: none;
+    border-radius: 30px;
+    padding: 13px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.main-btn,
+.yes-btn {
+    background: #ff69a6;
+    color: white;
+    box-shadow: 0 5px 12px rgba(255, 105, 166, 0.25);
+}
+
+.main-btn:hover,
+.yes-btn:hover {
+    background: #e94c91;
+    transform: scale(1.07);
+}
+
+.button-area {
+    position: relative;
+    min-height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.no-btn {
+    background: #eeeeee;
+    color: #777;
+}
+
+.no-btn:hover {
+    background: #dddddd;
+}
+
+#noMessage {
+    color: #e64f9b;
+    font-weight: bold;
+    min-height: 25px;
+}
+
+.big-emoji {
+    font-size: 75px;
+    animation: bounce 1.5s infinite;
+}
+
+.thank-you {
+    color: #e64f9b;
+    font-size: 25px;
+}
+
+/* YES BUTTONS ALL OVER THE SCREEN */
+.floating-yes {
+    position: fixed;
+    z-index: 5;
+    animation: popIn 0.3s ease;
+    white-space: nowrap;
+    font-size: 14px;
+    padding: 11px 20px;
+}
+
+/* Keep the original buttons accessible */
+.button-area .yes-btn,
+.button-area .no-btn {
+    position: relative;
+    z-index: 6;
+}
+
+/* SNOW */
+.snowflake {
+    position: fixed;
+    top: -20px;
+    color: white;
+    font-size: 15px;
+    pointer-events: none;
+    z-index: 0;
+    animation: snowfall linear forwards;
+}
+
+@keyframes snowfall {
+    to {
+        transform: translateY(110vh);
+        opacity: 0;
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes popIn {
+    from {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@media (max-width: 480px) {
+    .welcome-card,
+    .letter-card,
+    .result-card {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .question {
+        font-size: 23px;
+    }
+
+    .floating-yes {
+        font-size: 12px;
+        padding: 9px 14px;
+    }
+}
